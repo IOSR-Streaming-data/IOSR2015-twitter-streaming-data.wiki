@@ -1,0 +1,21 @@
+## 18.03.2015
+### Zarys działania aplikacji
+* analiza danych z Tweetera
+* moduł ściąga tweety i je buforuje
+* następny moduł odczytuje tweety z bufora, uruchamia map-reduce w celu obliczenia TFIDF,
+* termy wraz ze wskaźnikiem TFIDF są zapisywane do bazy danych
+* (istnieje prosta webaplikacja do odczytu tych danych)
+* aplikacja napisana w scali
+
+### Narzędzia ułatwiające prowadzenie projektu
+* CI: Travis
+* bug tracking: Huboard
+* CD: CodeShip
+
+### TODO (25.03.2015)
+* zastanowić się i określić co system będzie robił (szczegółowo)
+* zastanowić się jakie elementy (moduły) będą występowały w systemie, jak będzie wyglądała współpraca pomiędzy nimi, jakich technologii użyjemy
+* jakie narzędzia zostaną wykorzystane w projekcie (testy, code review, CI itd.)
+
+## 25.03.2015
+TBC

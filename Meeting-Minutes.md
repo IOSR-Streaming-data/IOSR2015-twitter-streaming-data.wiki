@@ -1,4 +1,4 @@
-## 18.03.2015
+# 18.03.2015
 ### Zarys działania aplikacji
 * analiza danych z Tweetera
 * moduł ściąga tweety i je buforuje
@@ -17,5 +17,5 @@
 * zastanowić się jakie elementy (moduły) będą występowały w systemie, jak będzie wyglądała współpraca pomiędzy nimi, jakich technologii użyjemy
 * jakie narzędzia zostaną wykorzystane w projekcie (testy, code review, CI itd.)
 
-## 25.03.2015
+# 25.03.2015
 TBC

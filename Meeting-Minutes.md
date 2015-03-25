@@ -18,4 +18,4 @@
 * jakie narzędzia zostaną wykorzystane w projekcie (testy, code review, CI itd.)
 
 # 25.03.2015
-TBC
+### Zarys działania aplikacji

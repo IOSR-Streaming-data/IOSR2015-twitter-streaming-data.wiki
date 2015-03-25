@@ -18,4 +18,16 @@
 * jakie narzędzia zostaną wykorzystane w projekcie (testy, code review, CI itd.)
 
 # 25.03.2015
-### Zarys działania aplikacji
+### Przebieg spotkania
+Źródło danych: Twitter
+Przedstawienie koncepcji technologii:
+* Akka
+* Apache Kafka
+* Apache Spark
+* Apache Cassandra
+
+Projekt ma aspekt typowo badawczy.
+
+
+### TODO (15.04.2015)
+ * poprawić dokumentację: spisać architekturę, wszystkie przypadki użycia!

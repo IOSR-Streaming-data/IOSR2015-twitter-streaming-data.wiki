@@ -1,3 +1,3 @@
 # Spis treści
 * [Meeting minutes](https://github.com/pprzetacznik/IOSR2015-twitter-streaming-data/wiki/Meeting-Minutes)
-* [Scala tutorials and docs](https://github.com/pprzetacznik/IOSR2015-twitter-streaming-data/issues/3)
+* [Scala tutorials and docs](https://github.com/pprzetacznik/IOSR2015-twitter-streaming-data/wiki/Scala-tutorials-and-docs)

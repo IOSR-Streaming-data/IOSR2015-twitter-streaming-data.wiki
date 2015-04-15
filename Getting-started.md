@@ -2,7 +2,7 @@
 
 # Getting started
 
-## Download Java, Scala and SBT version
+## Download Java, Scala and SBT
 
 Please note that we're using latest version of this tools. In particular:
 - Oracle JDK 1.8.0_40,

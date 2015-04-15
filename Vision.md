@@ -25,3 +25,10 @@ Main goal of this project is to compute TD-IDF statistic on Twitter's data using
 At this moment our architecture is similar to the one described by Helena Edelson in she's webinar.
 
 ![Diagram](https://raw.githubusercontent.com/killrweather/killrweather/master/diagrams/Asynchronous_Fault_Tolerant_Data_Pipeline.png)
+
+# Management
+
+For improving project management purposes we use:
+* Gitter.im - chat integrated with Github at https://gitter.im/IOSR-Streaming-data/IOSR2015-twitter-streaming-data
+* Huboard.com - Kanban board at https://huboard.com/IOSR-Streaming-data/IOSR2015-twitter-streaming-data
+* Travis - ![https://travis-ci.org/IOSR-Streaming-data/IOSR2015-twitter-streaming-data](https://travis-ci.org/IOSR-Streaming-data/IOSR2015-twitter-streaming-data.svg)

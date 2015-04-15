@@ -30,3 +30,20 @@ sbt compile
 # version 14x you should not need this, just import a new sbt project.
 sbt gen-idea
 ```
+
+## Configuring Cassandra
+
+1. [Download the latest Cassandra](http://cassandra.apache.org/download/) and open the compressed file.
+
+2. Start Cassandra - you may need to prepend with sudo, or chown /var/lib/cassandra. On the command line:
+
+```bash
+./apache-cassandra-{version}/bin/cassandra -f
+```
+
+3. Run the setup cql scripts to create the schema and populate the weather stations table. On the command line start a cqlsh shell:
+
+```bash
+cd /path/to/killrweather/data
+path/to/apache-cassandra-{version}/bin/cqlsh
+```

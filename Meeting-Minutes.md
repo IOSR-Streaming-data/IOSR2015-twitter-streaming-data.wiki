@@ -31,3 +31,14 @@ Projekt ma aspekt typowo badawczy.
 
 ### TODO (15.04.2015)
  * poprawić dokumentację: spisać architekturę, wszystkie przypadki użycia!
+
+# 29.04
+Prezentacja prostej aplikacji, pobierającej Tweety i wykonująca na niej proste operacje
+
+
+### TODO:
+TODO:
+* liczenie statystyki TF-IFD
+* deployment na maszynie cyfronetu
+* zapisywanie statystyki w bazie danych
+* napisać testy jednostkowe i wydajnościowe

@@ -1,0 +1,2 @@
+SBT allows multi-project builds, it is described in documentation at [link](http://www.scala-sbt.org/0.13/tutorial/Multi-Project.html)
+As this project has some modules, like handling connection to database, or integration with source data, so multi-project option may fit to our needs.

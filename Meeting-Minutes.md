@@ -50,4 +50,4 @@ Dostarczyć:
 * dokumentacja procesowa: wymagania funkcjonalne, niefunkcjonalne, stos technologiczny
 * link do repozytorium dla prowadzącego
 
-# Następne spotkanie 22.05, godz. 16.45
+Następne spotkanie 22.05, godz. 16.45

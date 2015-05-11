@@ -35,10 +35,19 @@ Projekt ma aspekt typowo badawczy.
 # 29.04
 Prezentacja prostej aplikacji, pobierającej Tweety i wykonująca na niej proste operacje
 
-
 ### TODO:
 TODO:
 * liczenie statystyki TF-IFD
 * deployment na maszynie cyfronetu
 * zapisywanie statystyki w bazie danych
 * napisać testy jednostkowe i wydajnościowe
+
+
+# 11.05 [SIUS]
+Dostarczyć:
+* diagram architektury, dokumentacja techniczna
+* mini podrędznik uzytkownika
+* dokumentacja procesowa: wymagania funkcjonalne, niefunkcjonalne, stos technologiczny
+* link do repozytorium dla prowadzącego
+
+# Następne spotkanie 22.05, godz. 16.45

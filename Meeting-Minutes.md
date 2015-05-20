@@ -51,3 +51,13 @@ Dostarczyć:
 * link do repozytorium dla prowadzącego
 
 Następne spotkanie 22.05, godz. 16.45
+
+# 20.05 [IOSR]
+Agenda:
+ - przedstawienie postępu na podstawie diagramu
+ - sprawdzić spark + cassandra dla liczby node'ów 1+1
+
+
+TODO:
+- integracja wszystkich części
+- dokumentacja

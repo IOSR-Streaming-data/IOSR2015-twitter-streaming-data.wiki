@@ -15,9 +15,9 @@ In order to deploy application, one must:
 `sbt assembly`
 2. `sbt assembly` creates single jar with all dependencies included in `/core/target` directory
 2. Use `spark-submit` script (provided with Spark distribution) to deploy assembled jar:
-
-`SPARK_MASTER_IP=12.34.56.78 bash -c './bin/spark-submit --deploy-mode cluster --class pl.edu.agh.iosr.iosr2015.data.streaming.twitter.Main path/to/core-assembly-0.1.0.jar <consumer key> <consumer secret> <access token> <access token secret>'`
+> cd /spark/root/dir/
+> SPARK_MASTER_IP=12.34.56.78 bash -c './bin/spark-submit --deploy-mode cluster --class pl.edu.agh.iosr.iosr2015.data.streaming.twitter.Main path/to/core-assembly-0.1.0.jar consumer_key consumer_secret access_token access_token-secret'`
 
 Where: 
 SPARK_MASTER_IP - IP address of Spark Master node
-<consumer key> <consumer secret> <access token> <access token secret> - values obtained from registered twitter application
+consumer_key consumer_secret access_token access_token_secret - values obtained from registered twitter application

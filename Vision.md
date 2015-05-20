@@ -11,6 +11,7 @@ We would like to create a fully distributed streaming data application. Our main
 * Apache Spark
 * Apache Cassandra
 * Amazon Elastic Cloud 2
+* Spray
 
 Project is inspired by Helena Edelson [webinar](http://www.datastax.com/dev/blog/streaming-big-data-with-spark-spark-streaming-kafka-cassandra-and-akka).
 
@@ -19,6 +20,10 @@ Please note that this project has research and development nature and some parts
 # Use cases
 
 Main goal of this project is to compute TD-IDF statistic on Twitter's data using fully distributed approach and achievements of scala's streaming data tools.
+
+We can consider two use cases from user perspective such as:
+- counting TF-IDF statistic on full collected dataset and shared to users by REST services,
+- counting TF-IDF statistic on note provided by user.
 
 # Architecture
 

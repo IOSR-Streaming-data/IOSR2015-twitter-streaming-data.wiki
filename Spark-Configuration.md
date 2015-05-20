@@ -18,8 +18,8 @@ In order to deploy application, one must:
 
 > cd /spark/root/dir/
 
-> SPARK_MASTER_IP=12.34.56.78 bash -c './bin/spark-submit --deploy-mode cluster --class pl.edu.agh.iosr.iosr2015.data.streaming.twitter.Main path/to/core-assembly-0.1.0.jar consumer_key consumer_secret access_token access_token-secret'`
+> SPARK_MASTER_IP=spark_master_ip bash -c './bin/spark-submit --deploy-mode cluster --class pl.edu.agh.iosr.iosr2015.data.streaming.twitter.Main path/to/core-assembly-0.1.0.jar consumer_key consumer_secret access_token access_token-secret'`
 
 Where: 
-SPARK_MASTER_IP - IP address of Spark Master node
+spark_master_ip - IP address of Spark Master node e.g 12.34.56.78
 consumer_key consumer_secret access_token access_token_secret - values obtained from registered twitter application

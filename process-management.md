@@ -1,3 +1,5 @@
+# Process management using Kanban methodology
+
 During project development we have implemented Agile methodology. Especially we emphasized Kanban practices. We put special effort to support following parts of this methodology during project development:
 * Kanban Board on [Huboard.com](http://huboard.com/IOSR-Streaming-data/IOSR2015-twitter-streaming-data/),
 * Regular meetings with clients - [Meeting minutes](Meeting-Minutes),

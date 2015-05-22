@@ -1,6 +1,8 @@
-[Spark configuration](spark-configuration)
-
 # Getting started
+
+## Spark configuration
+
+[Spark configuration](spark-configuration)
 
 ## Download Java, Scala and SBT
 

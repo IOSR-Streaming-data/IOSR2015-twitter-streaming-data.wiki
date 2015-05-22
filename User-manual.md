@@ -1,0 +1,1 @@
+Here will be user manual with tips, requests, responses and screenshots of our application.

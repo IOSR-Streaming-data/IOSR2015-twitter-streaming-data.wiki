@@ -37,3 +37,13 @@ returns data in json format as below:
 
 ## 3. Repository
 can be found [here](https://github.com/IOSR-Streaming-data/IOSR2015-twitter-streaming-data-client).
+
+
+## 4. Compiling/Running
+Project is managed by SBT (project management tool analoguous to maven). 
+So all dependencies and tasks are described in build.sbt which is project definition file.
+
+### 4.1. Compiling
+Simple install sbt, go to project folder and execute `sbt compile` command.
+### 4.2. Running
+Go to project folder and execute `sbt run` command to start application.

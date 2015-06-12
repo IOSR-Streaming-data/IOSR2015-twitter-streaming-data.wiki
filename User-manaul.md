@@ -5,6 +5,7 @@ HTTP Api provides access to data stored in project database: TFiDF statistics of
 
 ## 2. Api description
 as mentioned in project vision [look](https://github.com/IOSR-Streaming-data/IOSR2015-twitter-streaming-data/wiki/Vision#use-cases) project has two use cases:
+
 1. counting TF-IDF statistic on full collected dataset and shared to users by REST services
 2. counting TF-IDF statistic on note provided by user.
 

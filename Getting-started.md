@@ -32,8 +32,10 @@ sudo yum install sbt
 ```
 
 ## Configuring Spark on localhost
+```bash
 /path/to/spark/sbin/start-master.sh
 /path/to/spark/sbin/start-slaves.sh
+```
 
 ## Build project
 

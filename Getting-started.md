@@ -32,6 +32,16 @@ sudo yum install sbt
 ```
 
 ## Configuring Spark on localhost
+Edit `/path/to/spark/conf/slaves` file and put there following content:
+```text
+localhost
+```
+
+Edit `/path/to/spark/conf/spark-env.sh` file and put there following content:
+```bash
+export SPARK_WORKER_INSTANCES=2
+```
+
 ```bash
 /path/to/spark/sbin/start-master.sh
 /path/to/spark/sbin/start-slaves.sh

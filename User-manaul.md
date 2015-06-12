@@ -25,7 +25,7 @@ returns json as below:
 ```
 
 ### getting statistics of word in concrete document
-**/tfidf/$WORD/$DOCUMENT
+**/tfidf/$WORD/$DOCUMENTID**
 returns json as below:
 ```js
 {

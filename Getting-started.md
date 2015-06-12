@@ -42,6 +42,7 @@ Edit `/path/to/spark/conf/spark-env.sh` file and put there following content:
 export SPARK_WORKER_INSTANCES=2
 ```
 
+Run following commands:
 ```bash
 /path/to/spark/sbin/start-master.sh
 /path/to/spark/sbin/start-slaves.sh

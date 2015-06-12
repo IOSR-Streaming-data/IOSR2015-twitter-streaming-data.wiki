@@ -13,7 +13,7 @@ We would like to create a fully distributed streaming data application. Our main
 * Amazon Elastic Cloud 2
 * Spray
 
-** - not integrated yes into the project
+\* - not integrated yes into the project
 
 Project is inspired by Helena Edelson [webinar](http://www.datastax.com/dev/blog/streaming-big-data-with-spark-spark-streaming-kafka-cassandra-and-akka).
 

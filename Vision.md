@@ -6,12 +6,14 @@ In this document we would like to present vision of our project, uses cases and 
 
 We would like to create a fully distributed streaming data application. Our main goal is to provide users of our project prospect of using machine learning algorithms on data from big data repositories. In our project we would like to show how to compute TF-IDF statistic using [Twitter Streaming API](https://dev.twitter.com/streaming/overview). To achieve this goal we use following technologies:
 * Scala
-* Akka
-* Apache Kafka
+* Akka*
+* Apache Kafka*
 * Apache Spark
 * Apache Cassandra
 * Amazon Elastic Cloud 2
 * Spray
+
+* - not integrated yes into the project
 
 Project is inspired by Helena Edelson [webinar](http://www.datastax.com/dev/blog/streaming-big-data-with-spark-spark-streaming-kafka-cassandra-and-akka).
 

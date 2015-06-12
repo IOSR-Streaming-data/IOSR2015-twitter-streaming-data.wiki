@@ -1,1 +1,37 @@
-Here will be more information about REST service as soon as we deliver this code.
+# HTTP Api of Twitter Streaming Data
+
+## Goals
+HTTP Api provides access to data stored in project database: TFiDF statistics of tweets.
+
+## Api description
+api consists two endpoints:
+
+### getting statistics of word per each document from database
+**/tfidf/$WORD/** 
+returns json as below:
+```js
+[
+    {
+        "doc": 0,
+        "term": "ala",
+        "tfidf": 0.6528788029982135
+    },
+    {
+        "doc": 5,
+        "term": "ala",
+        "tfidf": 0
+    }
+]
+```
+
+### getting statistics of word in concrete document
+**/tfidf/$WORD/$DOCUMENT
+returns json as below:
+```js
+{
+    "doc": 5,
+    "term": "ala",
+    "tfidf": 0
+}
+```
+

@@ -48,7 +48,7 @@ Run following commands:
 /path/to/spark/sbin/start-slaves.sh
 ```
 
-## Build project
+## Build and run project
 
 ```bash
 git clone https://github.com/IOSR-Streaming-data/IOSR2015-twitter-streaming-data.git

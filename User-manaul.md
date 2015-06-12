@@ -8,7 +8,7 @@ api consists two endpoints:
 
 ### 2.1. Getting statistics of word per each document from database
 **/tfidf/$WORD/** 
-returns json as below:
+returns data in json format as below:
 ```js
 [
     {
@@ -26,7 +26,7 @@ returns json as below:
 
 ### 2.2. Getting statistics of word in concrete document
 **/tfidf/$WORD/$DOCUMENTID**
-returns json as below:
+returns data in json format as below:
 ```js
 {
     "doc": 5,

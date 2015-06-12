@@ -21,18 +21,6 @@ curl https://bintray.com/sbt/rpm/rpm | sudo tee /etc/yum.repos.d/bintray-sbt-rpm
 sudo yum install sbt
 ```
 
-## Build project
-
-```bash
-git clone https://github.com/killrweather/killrweather.git
-cd killrweather
-cd killrweather
-sbt compile
-# For IntelliJ users, this creates Intellij project files, but as of
-# version 14x you should not need this, just import a new sbt project.
-sbt gen-idea
-```
-
 ## Configuring Cassandra
 
 1. [Download the latest Cassandra](http://cassandra.apache.org/download/) and open the compressed file.
@@ -43,9 +31,17 @@ sbt gen-idea
 ./apache-cassandra-{version}/bin/cassandra -f
 ```
 
-3. Run the setup cql scripts to create the schema and populate the weather stations table. On the command line start a cqlsh shell:
+## Configuring Spark on localhost
+/path/to/spark/sbin/start-master.sh
+/path/to/spark/sbin/start-slaves.sh
+
+## Build project
 
 ```bash
-cd /path/to/killrweather/data
-path/to/apache-cassandra-{version}/bin/cqlsh
+git clone https://github.com/IOSR-Streaming-data/IOSR2015-twitter-streaming-data.git
+cd IOSR2015-twitter-streaming-data
+sbt assembly
+/path/to/spark/bin/spark-submit --class pl.edu.agh.iosr.iosr2015.data.streaming.twitter.Main --master spark://localhost:7077 target/scala-2.10/IOSR-streaming-data-0.1.0.jar <consumer key> <consumer secret> <access token> <access token secret> [<filters>]
 ```
+
+Please configure your application in Twitter and get `consumer key`, `consumer secret`, `access token`, `access token secret`.

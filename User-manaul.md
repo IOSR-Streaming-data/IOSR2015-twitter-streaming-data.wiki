@@ -14,7 +14,7 @@ returns json as below:
     {
         "doc": 0,
         "term": "ala",
-        "tfidf": 0.6528788029982135
+        "tfidf": 0.65287
     },
     {
         "doc": 5,
@@ -31,7 +31,7 @@ returns json as below:
 {
     "doc": 5,
     "term": "ala",
-    "tfidf": 0
+    "tfidf": 0.349754
 }
 ```
 

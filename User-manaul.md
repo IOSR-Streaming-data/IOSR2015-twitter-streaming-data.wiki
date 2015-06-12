@@ -1,12 +1,12 @@
 # HTTP Api of Twitter Streaming Data
 
-## Goals
+## 1. Goals
 HTTP Api provides access to data stored in project database: TFiDF statistics of tweets.
 
-## Api description
+## 2. Api description
 api consists two endpoints:
 
-### getting statistics of word per each document from database
+### 2.1. Getting statistics of word per each document from database
 **/tfidf/$WORD/** 
 returns json as below:
 ```js
@@ -24,7 +24,7 @@ returns json as below:
 ]
 ```
 
-### getting statistics of word in concrete document
+### 2.2. Getting statistics of word in concrete document
 **/tfidf/$WORD/$DOCUMENTID**
 returns json as below:
 ```js
@@ -35,5 +35,5 @@ returns json as below:
 }
 ```
 
-## repository
+## 3. Repository
 can be found [here](https://github.com/IOSR-Streaming-data/IOSR2015-twitter-streaming-data-client).

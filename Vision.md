@@ -15,7 +15,7 @@ We would like to create a fully distributed streaming data application. Our main
 
 \* - not integrated yes into the project
 
-Project is inspired by Helena Edelson [webinar](http://www.datastax.com/dev/blog/streaming-big-data-with-spark-spark-streaming-kafka-cassandra-and-akka).
+Project is inspired by Helena Edelson's [webinar](http://www.datastax.com/dev/blog/streaming-big-data-with-spark-spark-streaming-kafka-cassandra-and-akka).
 
 Please note that this project has research and development nature and some parts of this project may not working properly if you use different version of some tools. Moreover, some parts may be not tested properly and not working with expected results. Those technologies are very young and there are not as many literature about that as about Java technologies so this use case may be interesting.
 
